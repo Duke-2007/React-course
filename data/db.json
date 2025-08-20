@@ -1,0 +1,22 @@
+{
+  "Blogs": [
+    {
+      "title": "My First Blog",
+      "body": "Launching this blog feels like opening the first page of a new book — one that I get to write myself. My goal is to share ideas, stories, and experiences that inspire, inform, or simply spark curiosity. Whether you’re here to learn something new, enjoy a fresh perspective, or just pass the time, I’m glad you’re part of this journey. This is just the beginning, and I can't wait to see where it takes us!",
+      "author": "mario",
+      "id": "1"
+    },
+    {
+      "title": "Opening party",
+      "body": "What an unforgettable night! Our opening party was more than just a celebration — it was the start of a new chapter. The room was filled with laughter, music, and the warm energy of friends, family, and new faces. From the moment the first guest walked in until the last song faded, the atmosphere was pure excitement. We shared stories, enjoyed great food, and toasted to the future. This blog is here to keep that same spirit alive — a place to relive the highlights, share behind-the-scenes moments, and keep the conversation going long after the last balloon has floated away",
+      "author": "yoshi",
+      "id": "2"
+    },
+    {
+      "id": "28b1",
+      "title": "Hello, Duke",
+      "body": " British nobility, a duke is a nobleman holding the highest hereditary title, ranking below a prince and above a marqui,Historically, dukes have ruled independent duchies, particularly in some parts of Europ, In modern usage, the title is primarily ceremonial, although dukes may still hold positions of influence and participate in public lifeIt consistently ranks among the top universities in the United States and the world, particularly in areas like medicine, law, and engineering,Duke University is a private research university located in Durham, North Carolina, Duke emphasizes a commitment to community, inclusive excellence, and fostering a diverse and welcoming environment, according to Duke's website,The university's campus is known for its distinctive architecture, including the Georgian East Campus and the neo-Gothic West Campus",
+      "author": "Duke"
+    }
+  ]
+}
